@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Świat lotnictwa – Nikodem Web</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="quiz.js" defer></script>
+</head>
+<body>
+  <main class="site-wrap">
+    <header class="hero">
+      <p class="hero-icon">✈️</p>
+      <h1>Świat lotnictwa</h1>
+      <p>Wszystko o samolotach, lotniskach i lataniu!</p>
+    </header>
+
+    <nav class="site-nav" aria-label="Nawigacja">
+      <a href="index.html">Strona główna</a>
+      <a href="#samoloty">Samoloty</a>
+      <a href="#lotniska">Lotniska</a>
+      <a href="#symulator">Symulatory</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+
+    <section class="panel" id="samoloty">
+      <h2>🛫 Samoloty pasażerskie</h2>
+      <div class="plane-grid">
+        <article class="plane-card">
+          <h3>Airbus A380</h3>
+          <p>Ogromny samolot pasażerski z dwoma pokładami.</p>
+        </article>
+        <article class="plane-card">
+          <h3>Boeing 747</h3>
+          <p>Słynny samolot z charakterystycznym garbem na górnym pokładzie.</p>
+        </article>
+        <article class="plane-card">
+          <h3>Airbus A350</h3>
+          <p>Nowoczesny samolot przeznaczony do dalekich podróży.</p>
+        </article>
+        <article class="plane-card">
+          <h3>Boeing 737</h3>
+          <p>Popularny samolot pasażerski używany na wielu trasach.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" id="lotniska">
+      <h2>🏢 Jak działa lotnisko?</h2>
+      <p><strong>Pas startowy:</strong> miejsce, na którym samoloty startują i lądują.</p>
+      <p><strong>Wieża kontroli lotów:</strong> pomaga koordynować ruch samolotów.</p>
+      <p><strong>Terminal:</strong> budynek, w którym pasażerowie czekają na lot.</p>
+      <p><strong>Hangar:</strong> miejsce do przechowywania i obsługi samolotów.</p>
+    </section>
+
+    <section class="panel" id="symulator">
+      <h2>🎮 Symulatory lotnicze</h2>
+      <h3>Microsoft Flight Simulator 2024</h3>
+      <p>To symulator lotniczy, w którym można poznawać samoloty, lotniska i różne miejsca na świecie.</p>
+      <h3>Cessna 172</h3>
+      <p>Mały samolot, często wykorzystywany do nauki latania.</p>
+    </section>
+
+    <section class="panel" id="quiz">
+      <h2>🧠 Quiz lotniczy</h2>
+      <p>Wybierz poziom trudności i sprawdź swoją wiedzę!</p>
+      <div id="difficultyButtons" class="button-row" aria-label="Poziom trudności"></div>
+      <h3 id="question" class="quiz-question">Pytanie pojawi się tutaj.</h3>
+      <div id="answers" class="answers"></div>
+      <p id="feedback" class="feedback" aria-live="polite">Wybierz jedną odpowiedź!</p>
+      <button id="nextBtn" type="button" disabled>Następne pytanie</button>
+      <p id="score" class="score" aria-live="polite"></p>
+    </section>
+
+    <footer>
+      <a href="index.html">← Powrót na Nikodem Web</a>
+      <p>© Nikodem Web – Świat lotnictwa</p>
+    </footer>
+  </main>
+</body>
+</html>

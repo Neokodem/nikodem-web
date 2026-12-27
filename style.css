@@ -1,0 +1,181 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #d9efff;
+  color: #17324d;
+  font-family: Arial, sans-serif;
+  line-height: 1.55;
+}
+
+.site-wrap {
+  width: min(950px, calc(100% - 28px));
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.hero {
+  background: linear-gradient(135deg, #07558f, #159bd0);
+  color: white;
+  text-align: center;
+  padding: 34px 20px;
+  border-radius: 16px;
+}
+
+.hero h1 {
+  margin: 8px 0;
+  font-size: clamp(29px, 5vw, 40px);
+}
+
+.hero p {
+  margin: 8px 0;
+}
+
+.hero-icon {
+  font-size: 42px;
+}
+
+.panel {
+  background: white;
+  padding: 22px;
+  margin: 18px 0;
+  border-radius: 14px;
+  box-shadow: 0 3px 9px #00000012;
+}
+
+.panel h2 {
+  color: #0876bd;
+  margin-top: 0;
+}
+
+.link-grid,
+.plane-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+.big-link,
+button {
+  display: inline-block;
+  background: #0876bd;
+  color: white;
+  border: 0;
+  border-radius: 9px;
+  padding: 12px 16px;
+  text-decoration: none;
+  font-size: 16px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.big-link:hover,
+button:hover {
+  background: #064d80;
+}
+
+button:disabled {
+  background: #9bb9cc;
+  cursor: not-allowed;
+}
+
+.site-nav,
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  margin: 16px 0;
+}
+
+.site-nav {
+  background: #17324d;
+  padding: 14px;
+  border-radius: 10px;
+}
+
+.site-nav a,
+footer a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 8px;
+}
+
+.plane-card,
+.lesson-box {
+  background: #e7f5ff;
+  padding: 16px;
+  border-radius: 10px;
+  border-left: 5px solid #0876bd;
+}
+
+.plane-card h3 {
+  margin-top: 0;
+  color: #07558f;
+}
+
+.answers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 14px 0;
+}
+
+.quiz-question {
+  margin-top: 22px;
+}
+
+.feedback {
+  font-weight: bold;
+  min-height: 26px;
+}
+
+.score {
+  color: #365d79;
+  font-weight: bold;
+}
+
+.minecraft-hero {
+  background: linear-gradient(135deg, #347d35, #72a941);
+}
+
+.minecraft-hero h1 {
+  color: white;
+}
+
+.lesson-box {
+  margin-top: 20px;
+  border-left-color: #4c8b37;
+  background: #eef8e8;
+}
+
+footer {
+  text-align: center;
+  padding: 18px;
+  color: #456;
+}
+
+footer a {
+  display: inline-block;
+  color: #07558f;
+}
+
+@media (max-width: 600px) {
+  .site-wrap {
+    width: min(100% - 18px, 950px);
+    padding-top: 10px;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+
+  .site-nav a {
+    font-size: 14px;
+  }
+}
